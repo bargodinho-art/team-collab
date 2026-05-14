@@ -5,3 +5,5 @@ Simulação de trabalho colaborativo.
 
 ## Membros do grupo
 - Bárbara
+## Objetivo
+Aprender Git e VS Code.
